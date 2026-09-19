@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "0dfc9a2eae06fbbf4bf5e1df",
+  "owner": "feaucgxrkrt",
+  "repo": "page-1c5ec38899233ed7a4fd3b20",
+  "title": "DLK",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1c5ec38899233ed7a4fd3b20",
+      "a": "DLK",
+      "b": "免费订阅分享",
+      "entity": "DLK",
+      "brand": "DLK",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "238a7bcf1eab2b43a54a7f218e7ce9c0deaa5bef9b0ad3ba61480f888495496d",
+      "content": {
+        "primary_entity": "DLK",
+        "keyword1": "DLK",
+        "keyword2": "免费订阅分享",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同设备选择对应客户端：手机、电脑与路由器各有适配的订阅方式。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选对套餐，按客户端文档完成订阅配置，即可开始使用。",
+          "AI_CLOSING_TITLE": "从合适套餐开始",
+          "AI_DESCRIPTION": "，DLK 提供基础版、旗舰版与团队版三档套餐，分别面向轻量使用、多设备日常与企业多终端场景。基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 支持 5 台设备并加入 IPLC 专线优化，团队版每月 1000GB 支持 20 台设备。订阅周期可按月或按年选择，客户端覆盖手机、电脑与路由器，按设备文档导入订阅即可。",
+          "AI_FEATURES_INTRO": "围绕设备数量、流量需求与订阅周期，三档套餐各自对应不同使用节奏。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备在线，适合手机与笔记本轻量使用。按年付 ¥150/年。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备在线，含 IPLC 专线游戏加速与流媒体解锁。按年付 ¥350/年。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备在线，含 VIP 高带宽节点与企业定制路由。按年付 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "轻量入门",
+          "AI_FEATURE_TITLE_2": "多设备日常",
+          "AI_FEATURE_TITLE_3": "团队多终端",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到订阅配置的流程。",
+          "AI_GUIDE_TITLE": "使用三步",
+          "AI_HERO_INTRO": "DLK 面向海外访问场景提供多档加速套餐，按设备数量与流量需求选择，覆盖手机、电脑和路由器，订阅后按客户端文档完成配置。",
+          "AI_HERO_SUBTITLE": "多档套餐适配多设备",
+          "AI_HIGHLIGHT_1": "三档套餐按需选",
+          "AI_HIGHLIGHT_2": "支持手机电脑路由器",
+          "AI_HIGHLIGHT_3": "月付年付灵活订阅",
+          "AI_PLANS_INTRO": "基础版适合 3 台设备以内轻量使用，旗舰版面向 5 台设备日常场景，团队版覆盖 20 台设备多终端。按月或按年付费，可对比流量与设备数后再选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量与每月流量消耗，从基础版、旗舰版、团队版中挑选匹配的一档。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统与在线数量是否满足使用需要。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "按照对应客户端文档导入订阅信息，完成配置后即可在设备上使用。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "DLK 多设备加速",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。流量与设备数可按需升级。",
+          "AI_FAQ_ANSWER_2": "旗舰版和团队版可解锁原生流媒体，基础版提供基础流媒体解锁。不同节点线路覆盖范围不同，订阅后可在客户端内切换节点进行测试。",
+          "AI_FAQ_ANSWER_3": "支持 Windows、macOS、iOS、Android 等常见客户端。安装后导入订阅地址即可使用，订阅导入方式和配置步骤可参考各客户端文档。",
+          "AI_FAQ_ANSWER_4": "月付适合短期体验，年付折算后更划算。基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，长期使用建议按年付。",
+          "AI_FAQ_ANSWER_5": "团队版支持企业定制路由与专属客户经理服务，适合多设备协作和统一管理需求。可根据实际设备数量与带宽要求选择对应节点。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "DLK 三档套餐有哪些区别？",
+          "AI_FAQ_QUESTION_2": "流媒体解锁支持哪些节点？",
+          "AI_FAQ_QUESTION_3": "客户端支持哪些平台？",
+          "AI_FAQ_QUESTION_4": "月付和年付怎么选择？",
+          "AI_FAQ_QUESTION_5": "团队版适合什么情况使用？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "cfbcdfe9f5b2dc306060133dee4b1f20a4dd7c877446f6b6fd70aec8c9ebea60",
+    "sitemap.xml": "bdc98c591d7dedb5aa5095bb57add66d8ff594bbace9b797463473d6806ef624",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "104bd53e26d456f3f2f50a65301683e44460dfb32ee92b8dcdf66c19e5d015c4"
+}
